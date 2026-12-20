@@ -7,10 +7,10 @@ Volume, canais, setas, teclado e mais. Sem conta, sem anúncios, grátis e de c�
 
 <br>
 
-[![INSTALAR - Baixar o APK](https://img.shields.io/badge/INSTALAR-Baixar_o_APK-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SEUUSUARIO/MyControl/releases/latest/download/MyControl.apk)
+[![INSTALAR APK](https://img.shields.io/badge/INSTALAR-APK-brightgreen?style=for-the-badge)](https://github.com/AndreyRodriguesPantoja/MyControl/releases/latest/download/mycontrol.apk)
 
 <sub>Toque no botão verde **pelo celular** para baixar o aplicativo.<br>
-O botão não apareceu? [Use este link direto](https://github.com/SEUUSUARIO/MyControl/releases/latest/download/MyControl.apk).</sub>
+O botão não apareceu? [Use este link direto](https://github.com/AndreyRodriguesPantoja/MyControl/releases/latest/download/mycontrol.apk).</sub>
 
 <br>
 
