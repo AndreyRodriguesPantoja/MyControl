@@ -1,6 +1,8 @@
 <div align="center">
 
 # 📺 MyControl
+**ESSE PROJETO NASCEU DE UMA NECESSIDADE MINHA E DA RAIVA DOS AD'S EXCESSIVO DOS NOS APLICATIVOS DE CONTROLE "FREE"**
+-Se de alguma forma doi útil para você me de um feedback, e como não testei em algumas tv's não sei se vai funcionar 100%-
 
 **Use o celular como controle remoto da sua TV.**
 Volume, canais, setas, teclado e mais. Sem conta, sem anúncios, grátis e de código aberto.
