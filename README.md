@@ -5,7 +5,7 @@
 
 Se de alguma forma foi útil para você esse aplicativo, me de um feedback, e como não testei em algumas tv's não sei se vai funcionar 100%
 
-Não precisa cadastrar nada de GOOGLE ou CRIAR CONTA é 100% FREE.
+Não precisa cadastrar nada de GOOGLE ou CRIAR CONTA, é 100% FREE.
 
 **Use o celular como controle remoto da sua TV.**
 Volume, canais, setas, teclado e mais. Sem conta, sem anúncios, grátis e de código aberto.
